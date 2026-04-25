@@ -1,4 +1,6 @@
-# BRENE - A SuSFS/KernelSU module for SuSFS patched kernels
+# Kamikakushi - A SuSFS/KernelSU module for SuSFS patched kernels
+
+Kamikakushi is a fork of BRENE with a few modifications.
 
 This module is used for installing a userspace helper tool called ksu_susfs and susfs (They are the same binary) into /data/adb/ksu/bin/ to communicate with SUSFS kernel.
 
@@ -28,6 +30,7 @@ More information soon.
 
 ## Credits
 
+- [`BRENE`](https://github.com/rrr333nnn333/BRENE)
 - [`Magisk`](https://github.com/topjohnwu/Magisk)
 - [`KernelSU`](https://github.com/tiann/KernelSU)
 - [`susfs4ksu`](https://gitlab.com/simonpunk/susfs4ksu)
